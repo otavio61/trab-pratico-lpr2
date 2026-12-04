@@ -83,7 +83,7 @@ public class FramePontuacao extends JFrame {
 
         while (true) {
 
-            String nome = JOptionPane.showInputDialog(this,"parabéns! Você entrou no ranking. Digite seu nome:");
+            String nome = JOptionPane.showInputDialog(this,"parabéns! Você entrou no ranking. Digite seu nome:", "Registrar Pontuação", JOptionPane.INFORMATION_MESSAGE);
 
             if (nome == null) {
                 return null;
