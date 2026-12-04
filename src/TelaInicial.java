@@ -72,6 +72,8 @@ public class TelaInicial extends JFrame {
             framePontuacao.setVisible(true);
         });
 
+        setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
+
         telas.add(painel, MENU);
         setContentPane(telas);
         setVisible(true);
@@ -106,5 +108,12 @@ public class TelaInicial extends JFrame {
         return botao;
     }
 
-
+    private void setLookAndFeel(String lookAndFeel){
+        try {
+            UIManager.setLookAndFeel(lookAndFeel);
+            SwingUtilities.updateComponentTreeUI(this);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
 }

@@ -6,9 +6,7 @@ public class Nave extends Desenho{
     
     private int coordenadaNaveX, coordenadaNaveY;
     private boolean esquerda, direita;
-    private Color corNave;
-
-
+    // private Color corNave;
 
     public Nave(int altura, int largura, int coordenadaNaveX, int coordenadaNaveY, Color corNave) {
         super(altura, largura);
@@ -17,16 +15,16 @@ public class Nave extends Desenho{
         this.coordenadaNaveY = coordenadaNaveY;
         this.esquerda = false;
         this.direita = false;
-        this.corNave = corNave;
+        // this.corNave = corNave;
     }
 
-    public Color getcorNave() {
-        return corNave;
-    }
+    // public Color getcorNave() {
+    //     return corNave;
+    // }
 
-    public void setcorNave(Color corNave) {
-        this.corNave = corNave;
-    }
+    // public void setcorNave(Color corNave) {
+    //     this.corNave = corNave;
+    // }
 
     public boolean isEsquerda() {
         return esquerda;

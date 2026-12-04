@@ -51,23 +51,10 @@ public class FramePrincipal extends JFrame{
         menuBar.add(menu);
 
         setJMenuBar(menuBar);
-
-        setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
     }
 
     public void iniciarJogo() {
         setVisible(true);
         painelNavinha.requestFocusInWindow();
     }
-
-    private void setLookAndFeel(String lookAndFeel){
-        try {
-            UIManager.setLookAndFeel(lookAndFeel);
-            SwingUtilities.updateComponentTreeUI(this);
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
-    }
-
-
 }

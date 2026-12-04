@@ -68,8 +68,6 @@ public class PainelNavinha extends JPanel implements KeyListener {
         timerColisao.start();
     }
 
-    
-
     @Override   
     public void keyPressed(KeyEvent e) {
         if (e.getKeyCode() == KeyEvent.VK_LEFT)
@@ -87,8 +85,7 @@ public class PainelNavinha extends JPanel implements KeyListener {
     }
 
     @Override
-    public void keyTyped(KeyEvent e) {
-    }
+    public void keyTyped(KeyEvent e) {}
 
     @Override
     protected void paintComponent(Graphics g) {
